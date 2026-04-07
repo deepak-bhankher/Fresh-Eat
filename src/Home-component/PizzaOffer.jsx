@@ -28,7 +28,7 @@ function PizzaOffer () {
           <img
             src="pizza.png "
             alt="pizza"
-            className="w-[200px] sm:w-[300px] md:w-[400px] lg:w-[500px] animate-bounce"
+            className="w-[200px] sm:w-[300px] md:w-[400px] lg:w-[500px]  animate-[movelr_2s_ease-in-out_infinite]"
           />
         </div>
       </section>

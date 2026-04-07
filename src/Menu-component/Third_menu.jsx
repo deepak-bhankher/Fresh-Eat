@@ -10,7 +10,7 @@ function Third_menu () {
       >
         <div className="max-w-xl items-start text-left ">
           <p className="text-red-600 font-bold text-lg sm:text-xl ">
-            WELCOME FRESHEAT
+            WELCOME FRESHEAT  
           </p>
           <h1 className="mt-2 text-2xl sm:text-3xl md:text-4xl lg:text-5xl  font-bold text-white">
             TODAY SPACIAL FOOD
@@ -28,7 +28,7 @@ function Third_menu () {
           <img
             src="pizza.png "
             alt="pizza"
-            className="w-[200px] sm:w-[300px] md:w-[400px] lg:w-[500px] animate-bounce"
+            className="w-[200px] sm:w-[300px] md:w-[400px] lg:w-[500px] animate-pulse"
           />
         </div>
       </section>

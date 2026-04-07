@@ -7,7 +7,7 @@ import { Link } from "react-router-dom";
         className="min-h-screen bg-cover bg-center flex items-center px-6 md:px-16"
         style={{ backgroundImage: "url('/bg_first.jpg')" }}
       >
-        <div className="max-w-xl ">
+        <div className="max-w-7xl ">
           <p className="text-orange-500 text-xl sm:text-2xl md:text-3xl lg:text-4xl text-center sm:text-left  font-semibold tracking-widest mb-3">
             WELCOME FRESHEAT
           </p>

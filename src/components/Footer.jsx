@@ -104,7 +104,7 @@ function Footer() {
             <p className="font-medium mt-4">Monday – Friday: 8am – 4pm <br/>
 Saturday: 8am – 12am</p>
 
-<input type="text" placeholder="Your Email Address" className="bg-white h-10 text-black rounded-xl mt-5" />
+<input type="text" placeholder="Your Email Address" className="bg-white p-3 h-10 text-black rounded-xl mt-5" />
           </div>
         </div>
       </div>

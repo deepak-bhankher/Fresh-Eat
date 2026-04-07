@@ -1,6 +1,8 @@
 import React from "react";
-function Sec_menu () {
-     const Dishes = [
+import { Link } from "react-router-dom";
+
+function Sec_menu() {
+  const Dishes = [
     {
       NAME: "Chiken Fried Rice",
       DEC: "The registration fee",
@@ -31,25 +33,11 @@ function Sec_menu () {
       RS: "$39.00",
       IMAGE: "pasta.jpg",
     },
-    
     {
-      NAME: "Egg Cucumber",
+      NAME: "Chiken Noodles",
       DEC: "The registration fee",
-      RS: "$28.00",
-      IMAGE: "egg_chacumbar.png",
-    }
-    ,
-    {
-      NAME: "Chinese Pasta",
-      DEC: "The registration fee",
-      RS: "$28.00",
-      IMAGE: "pasta2.jpg",
-    },
-     {
-      NAME: "Chiken Fried Rice",
-      DEC: "The registration fee",
-      RS: "$100.99",
-      IMAGE: "Rice.png",
+      RS: "$39.00",
+      IMAGE: "pasta.jpg",
     },
     {
       NAME: "Chiken leg piece",
@@ -58,10 +46,10 @@ function Sec_menu () {
       IMAGE: "leg_piece.png",
     },
     {
-      NAME: "Chiken Pizza",
+      NAME: "Egg Cucumber",
       DEC: "The registration fee",
-      RS: "$26.00",
-      IMAGE: "chiken_Pizza.png",
+      RS: "$28.00",
+      IMAGE: "egg_chacumbar.png",
     },
     {
       NAME: "Chiken Noodles",
@@ -69,18 +57,11 @@ function Sec_menu () {
       RS: "$39.00",
       IMAGE: "pasta.jpg",
     },
-    {
-      NAME: "Chinese Pasta",
-      DEC: "The registration fee",
-      RS: "$28.00",
-      IMAGE: "pasta2.jpg",
-    }
   ];
 
-
-
-    return (
-        <div>
+  return (
+<div>
+ <div>
  <div className="mt-20 mb-5">
         <h2 className="text-center font-bold  mt-5 text-orange-500 mb-5">
           POPULAR DISHES
@@ -113,8 +94,9 @@ function Sec_menu () {
         </div>
       </div>
 
-
         </div>
-    )
+</div>
+  )
 }
-export default  Sec_menu;
+
+export default Sec_menu;

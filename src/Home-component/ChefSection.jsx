@@ -25,8 +25,8 @@ function ChefSection () {
         <h1 className="text-4xl font-bold mt-2">Meet Our Expert Chefe</h1>
       </div>
 
-      <div className="mx-auto max-w-7xl py-10 px-4 items-center ml-6">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 max-w-6xl gap-20 place-items-center p-2">
+      <div className="mx-auto max-w-7xl py-10 px-4 items-center   ">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 max-w-6xl gap-20 mx-auto place-items-center p-2">
           {Chefe.map((C, index) => (
             <div
               key={index}

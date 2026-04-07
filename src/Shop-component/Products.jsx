@@ -1,99 +1,83 @@
 import React from "react";
-import { Link } from "react-router-dom";
+
 function Products() {
-  const Products = [
-    {
-      name: "Chicken Pizza",
-      img: "chiken_Pizza.png",
-      title: "The registration fee",
-      Rs: "$24.00",
-      btn: "ORDER NOW",
-    },
+  const items = [
     {
       name: "Egg and Cucumber",
-      img: "egg_chacumbar.png",
-      title: "The registration fee",
-      Rs: "$24.00",
-      btn: "ORDER NOW",
-    },
-    {
-      name: "Chicken Fried Rice",
-      img: "Rice.png",
-      title: "The registration fee",
-      Rs: "$24.00",
-      btn: "ORDER NOW",
+      title: "Fresh & Healthy",
+      Rs: "$28",
+      image: "egg_chacumbar.png",
     },
     {
       name: "Chicken Leg Piece",
-      img: "leg_piece.png",
-      title: "The registration fee",
-      Rs: "$24.00",
-      btn: "ORDER NOW",
-    },
-
-    {
-      name: "Egg and Cucumber",
-      img: "egg_chacumbar.png",
-      title: "The registration fee",
-      Rs: "$24.00",
-      btn: "ORDER NOW",
+      title: "Crispy & Juicy",
+      Rs: "$20.99",
+      image: "leg_piece.png",
     },
     {
       name: "Chicken Fried Rice",
-      img: "Rice.png",
-      title: "The registration fee",
-      Rs: "$24.00",
-      btn: "ORDER NOW",
+      title: "Spicy Special",
+      Rs: "$100",
+      image: "Rice.png",
     },
     {
       name: "Chicken Pizza",
-      img: "chiken_Pizza.png",
-      title: "The registration fee",
-      Rs: "$24.00",
-      btn: "ORDER NOW",
+      title: "Cheesy Blast",
+      Rs: "$26",
+      image: "chiken_Pizza.png",
     },
-
     {
-      name: "Egg and Cucumber",
-      img: "egg_chacumbar.png",
-      title: "The registration fee",
-      Rs: "$24.00",
-      btn: "ORDER NOW",
+      name: "Burger",
+      title: "Double Patty",
+      Rs: "$60",
+      image: "burger.jpg",
+    },
+    {
+      name: "Momos",
+      title: "Steam Hot",
+      Rs: "$50",
+      image: "momos.png",
     },
     {
       name: "Chicken Leg Piece",
-      img: "leg_piece.png",
-      title: "The registration fee",
-      Rs: "$24.00",
-      btn: "ORDER NOW",
+      title: "Crispy & Juicy",
+      Rs: "$20.99",
+      image: "leg_piece.png",
     },
     {
-      name: "Chicken Pizza",
-      img: "chiken_Pizza.png",
-      title: "The registration fee",
-      Rs: "$24.00",
-      btn: "ORDER NOW",
+      name: "Pasta",
+      title: "Italian Style",
+      Rs: "$90",
+      image: "pasta.jpg",
     },
   ];
+
   return (
-    <div className="max-w-7xl mx-auto p-20 ">
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 max-w-6xl gap-10 mx-auto">
-        {Products.map((A, item) => (
-          <div key={item} className="pt-16 pb-4 text-center relative">
+    <div className="max-w-7xl mx-auto p-20">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
+        {items.map((item, index) => (
+          <div
+            key={index}
+            className="border border-gray-300 rounded-3xl shadow-2xl w-full text-center p-5"
+          >
             <div className="flex justify-center">
               <img
-                src={A.img}
-                alt="img"
-                className="h-32 w-32  hover:scale-105 transition-all duration-500  "
+                src={item.image}
+                alt="image"
+                className="h-40 w-40 hover:scale-105 duration-400 "
               />
             </div>
 
-            <div className="border border-gray-300 rounded-3xl shadow-2xl  h-60 -mt-5 ">
-              <h1 className="text-2xl font-bold mt-5">{A.name}</h1>
-              <h2 className="mt-3 text-gray-600">{A.title}</h2>
-              <h3 className="text-xl mt-3 font-bold text-red-600">{A.Rs}</h3>
-              <button className="mt-3 border font-extralight border-gray-200 bg-red-100 px-3 py-1 rounded-2xl hover:bg-red-600 hover:text-white hover:scale-105 transition-all  duration-500 cursor-pointer">
-                <Link to="/Contact"> {A.btn}</Link>
+            <div>
+              <h1 className="text-xl font-bold mt-5">{item.name}</h1>
+              <h2 className="mt-3 text-gray-600">{item.title}</h2>
+              <h3 className="text-xl mt-3 font-bold text-red-600">
+                {item.price}
+              </h3>
+
+              {/* ORDER BUTTON */}
+              <button className="mt-5 bg-red-100 text-red-600 hover:scale-105 duration-400 cursor-pointer font-bold hover:text-white px-6 py-2 rounded-2xl hover:bg-red-600 transition-all">
+                Order
               </button>
             </div>
           </div>
@@ -102,4 +86,5 @@ function Products() {
     </div>
   );
 }
+
 export default Products;
